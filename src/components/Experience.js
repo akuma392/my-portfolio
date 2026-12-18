@@ -33,13 +33,13 @@ export default function Experience() {
                         </p>
                     </div>
 
-                    <div className="relative border-l-2 border-sky-500/30 dark:border-sky-400/25 ml-3 sm:ml-6 space-y-10 pl-8 sm:pl-12">
+                    <div className="relative border-l-2 border-sky-500/30 dark:border-sky-400/25 ml-2 sm:ml-6 space-y-10 pl-4 sm:pl-12">
                         {data.experience.map((exp) => {
                             const accent = ACCENT_MAP[exp.accent] || ACCENT_MAP.sky;
                             return (
                                 <div key={exp.id} className="relative reveal">
-                                    <span className={`timeline-dot absolute -left-[41px] sm:-left-[57px] top-6 w-4 h-4 rounded-full bg-gradient-to-br ${accent.dot}`} />
-                                    <div className="glass-card glass-card-hover rounded-3xl p-8 space-y-6">
+                                    <span className={`timeline-dot absolute -left-[23px] sm:-left-[57px] top-6 w-4 h-4 rounded-full bg-gradient-to-br ${accent.dot}`} />
+                                    <div className="glass-card glass-card-hover rounded-3xl p-4 sm:p-8 space-y-5 sm:space-y-6">
                                         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
                                             <div className="space-y-1">
                                                 <h3 className="text-xl sm:text-2xl font-bold">{exp.company}</h3>
@@ -64,14 +64,14 @@ export default function Experience() {
                                         )}
 
                                         {Array.isArray(exp.projects) && exp.projects.length > 0 && (
-                                            <div className="space-y-4 pt-4 border-t border-slate-200/60 dark:border-slate-800/80">
+                                            <div className="space-y-3 md:space-y-4 pt-3 md:pt-4 border-t border-slate-200/60 dark:border-slate-800/80">
                                                 {exp.projects.map((proj) => (
                                                     <details
                                                         key={proj.name}
-                                                        className="group rounded-2xl bg-white/50 dark:bg-slate-900/50 border border-slate-200/50 dark:border-slate-800/70 overflow-hidden"
+                                                        className="group border-b md:border-b-0 border-slate-200/60 dark:border-slate-800/70 last:border-b-0 md:rounded-2xl md:bg-white/50 md:dark:bg-slate-900/50 md:border md:border-slate-200/50 md:dark:border-slate-800/70 overflow-hidden"
                                                     >
-                                                        <summary className="list-none cursor-pointer p-5 flex items-center justify-between gap-4 select-none [&::-webkit-details-marker]:hidden">
-                                                            <div className="space-y-1">
+                                                        <summary className="list-none cursor-pointer py-3 md:p-5 flex items-center justify-between gap-3 md:gap-4 select-none [&::-webkit-details-marker]:hidden">
+                                                            <div className="space-y-1 min-w-0">
                                                                 <div className="flex flex-wrap items-center gap-2">
                                                                     <h4 className="text-base sm:text-lg font-bold">{proj.name}</h4>
                                                                     <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
@@ -95,7 +95,7 @@ export default function Experience() {
                                                             </svg>
                                                         </summary>
 
-                                                        <div className="px-5 pb-5 pt-2 border-t border-slate-200/50 dark:border-slate-800/70 space-y-2.5">
+                                                        <div className="pb-4 md:px-5 md:pb-5 pt-2 md:border-t border-slate-200/50 dark:border-slate-800/70 space-y-2.5">
                                                             <p className="text-sm text-slate-600 dark:text-slate-300">
                                                                 <span className="font-semibold text-slate-800 dark:text-slate-100">Role: </span>
                                                                 {proj.role}
@@ -119,7 +119,7 @@ export default function Experience() {
                     </div>
                 </div>
 
-                <div id="education" className="pt-4 space-y-8 scroll-mt-24">
+                <div id="education" className="pt-8 space-y-10 scroll-mt-24">
                     <div className="space-y-3 reveal">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-violet-600 dark:text-violet-400">
                             Academic Background
@@ -131,7 +131,7 @@ export default function Experience() {
                         {data.education.map((edu) => {
                             const accent = ACCENT_MAP[edu.accent] || ACCENT_MAP.sky;
                             return (
-                                <div key={edu.id} className="glass-card glass-card-hover rounded-3xl p-8 space-y-4 reveal">
+                                <div key={edu.id} className="glass-card glass-card-hover rounded-3xl p-6 sm:p-8 space-y-4 reveal">
                                     <div className={`w-12 h-12 rounded-2xl flex items-center justify-center ${accent.badge}`}>
                                         <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
                                             <path d="M12 14l9-5-9-5-9 5 9 5z" />
