@@ -20,9 +20,9 @@ const ACCENT_MAP = {
 
 export default function Experience() {
     return (
-        <section id="experience" className="w-full py-10 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
-            <div className="w-full space-y-10">
-                <div className="space-y-8">
+        <section id="experience" className="w-full py-6 sm:py-8 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full space-y-6 sm:space-y-10">
+                <div className="space-y-6 sm:space-y-8">
                     <div className="space-y-3 reveal">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                             Career Journey
@@ -33,7 +33,7 @@ export default function Experience() {
                         </p>
                     </div>
 
-                    <div className="relative border-l-2 border-sky-500/30 dark:border-sky-400/25 ml-2 sm:ml-6 space-y-10 pl-4 sm:pl-12">
+                    <div className="relative border-l-2 border-sky-500/30 dark:border-sky-400/25 ml-2 sm:ml-6 space-y-6 sm:space-y-10 pl-4 sm:pl-12">
                         {data.experience.map((exp) => {
                             const accent = ACCENT_MAP[exp.accent] || ACCENT_MAP.sky;
                             return (
@@ -119,7 +119,7 @@ export default function Experience() {
                     </div>
                 </div>
 
-                <div id="education" className="pt-8 space-y-10 scroll-mt-24">
+                <div id="education" className="pt-2 sm:pt-4 space-y-6 sm:space-y-10 scroll-mt-24">
                     <div className="space-y-3 reveal">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-violet-600 dark:text-violet-400">
                             Academic Background
@@ -127,7 +127,7 @@ export default function Experience() {
                         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">Education</h2>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 lg:gap-8">
                         {data.education.map((edu) => {
                             const accent = ACCENT_MAP[edu.accent] || ACCENT_MAP.sky;
                             return (

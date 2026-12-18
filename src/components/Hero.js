@@ -24,10 +24,10 @@ export default function Hero() {
     const { profile, stats } = data;
 
     return (
-        <section id="home" className="w-full pt-24 pb-8 lg:pt-28 lg:pb-10 px-6 sm:px-10 lg:px-16 xl:px-24 flex items-center">
-            <div className="w-full space-y-8 lg:space-y-10">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-16 items-center">
-                    <div className="lg:col-span-7 space-y-8 reveal visible">
+        <section id="home" className="w-full pt-20 pb-5 sm:pt-24 sm:pb-8 lg:pt-28 lg:pb-10 px-6 sm:px-10 lg:px-16 xl:px-24 flex items-center">
+            <div className="w-full space-y-6 sm:space-y-8 lg:space-y-10">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10 xl:gap-16 items-center">
+                    <div className="lg:col-span-7 space-y-6 sm:space-y-8 reveal visible">
                         <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card text-xs sm:text-sm font-semibold text-emerald-700 dark:text-emerald-300 border-emerald-500/30">
                             <span className="relative flex h-2.5 w-2.5">
                                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />

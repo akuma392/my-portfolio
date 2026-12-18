@@ -84,8 +84,8 @@ export default function Projects() {
     );
 
     return (
-        <section id="projects" className="w-full py-10 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
-            <div className="w-full space-y-8">
+        <section id="projects" className="w-full py-6 sm:py-8 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full space-y-6 sm:space-y-8">
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
                     <div className="space-y-3">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
@@ -115,7 +115,7 @@ export default function Projects() {
                     </div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
                     {filteredProjects.map((project) => (
                         <article key={project.id} className="glass-card glass-card-hover rounded-3xl overflow-hidden flex flex-col reveal visible">
                             <div className={`h-48 p-5 bg-gradient-to-br ${project.gradient} border-b border-slate-200/40 dark:border-slate-700/40 flex flex-col justify-between`}>

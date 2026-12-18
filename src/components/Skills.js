@@ -18,8 +18,8 @@ const ACCENT_STYLES = {
 
 export default function Skills() {
     return (
-        <section id="skills" className="w-full py-10 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
-            <div className="w-full space-y-8">
+        <section id="skills" className="w-full py-6 sm:py-8 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full space-y-6 sm:space-y-8">
                 <div className="space-y-3 reveal">
                     <span className="inline-block text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">
                         Core Competencies
@@ -30,7 +30,7 @@ export default function Skills() {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
                     {data.skillGroups.map((group) => {
                         const style = ACCENT_STYLES[group.accent] || ACCENT_STYLES.sky;
                         return (
