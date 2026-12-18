@@ -1,45 +1,117 @@
 import data from '../data/portfolioData.json';
 
 const ACCENT_MAP = {
-    sky: { text: 'text-sky-600 dark:text-sky-400', badge: 'bg-sky-500/15 text-sky-700 dark:text-sky-300', dot: 'from-sky-400 to-indigo-500' },
-    indigo: { text: 'text-indigo-600 dark:text-indigo-400', badge: 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300', dot: 'from-indigo-400 to-violet-500' },
-    violet: { text: 'text-violet-600 dark:text-violet-400', badge: 'bg-violet-500/15 text-violet-700 dark:text-violet-300', dot: 'from-violet-400 to-fuchsia-500' },
+    sky: {
+        text: 'text-sky-600 dark:text-sky-400',
+        badge: 'bg-sky-500/15 text-sky-700 dark:text-sky-300',
+        dot: 'from-sky-400 to-indigo-500',
+    },
+    indigo: {
+        text: 'text-indigo-600 dark:text-indigo-400',
+        badge: 'bg-indigo-500/15 text-indigo-700 dark:text-indigo-300',
+        dot: 'from-indigo-400 to-violet-500',
+    },
+    violet: {
+        text: 'text-violet-600 dark:text-violet-400',
+        badge: 'bg-violet-500/15 text-violet-700 dark:text-violet-300',
+        dot: 'from-violet-400 to-fuchsia-500',
+    },
 };
 
 export default function Experience() {
     return (
-        <section id="experience" className="w-full py-24 lg:py-32 px-6 sm:px-10 lg:px-16 xl:px-24">
-            <div className="w-full space-y-20">
-                <div className="space-y-12">
+        <section id="experience" className="w-full py-10 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full space-y-10">
+                <div className="space-y-8">
                     <div className="space-y-3 reveal">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
                             Career Journey
                         </span>
                         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">Work Experience</h2>
                         <p className="text-slate-600 dark:text-slate-400 max-w-2xl text-base sm:text-lg">
-                            7+ years building production web platforms, leading frontend architecture, and integrating AI capabilities.
+                            8+ years building production web platforms, leading frontend architecture, and integrating AI capabilities.
                         </p>
                     </div>
 
                     <div className="relative border-l-2 border-sky-500/30 dark:border-sky-400/25 ml-3 sm:ml-6 space-y-10 pl-8 sm:pl-12">
-                        {data.experience.map((role) => {
-                            const accent = ACCENT_MAP[role.accent] || ACCENT_MAP.sky;
+                        {data.experience.map((exp) => {
+                            const accent = ACCENT_MAP[exp.accent] || ACCENT_MAP.sky;
                             return (
-                                <div key={role.id} className="relative reveal">
+                                <div key={exp.id} className="relative reveal">
                                     <span className={`timeline-dot absolute -left-[41px] sm:-left-[57px] top-6 w-4 h-4 rounded-full bg-gradient-to-br ${accent.dot}`} />
-                                    <div className="glass-card glass-card-hover rounded-3xl p-8 space-y-4">
-                                        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                                            <div>
-                                                <h3 className="text-xl sm:text-2xl font-bold">{role.title}</h3>
-                                                <p className={`font-semibold ${accent.text}`}>{role.company}</p>
+                                    <div className="glass-card glass-card-hover rounded-3xl p-8 space-y-6">
+                                        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+                                            <div className="space-y-1">
+                                                <h3 className="text-xl sm:text-2xl font-bold">{exp.company}</h3>
+                                                <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                                                    {exp.location} · {exp.period}
+                                                </p>
+                                                <p className={`font-semibold text-sm sm:text-base ${accent.text}`}>
+                                                    {exp.designation}
+                                                </p>
                                             </div>
                                             <span className={`inline-flex self-start px-3.5 py-1.5 rounded-full text-xs font-semibold ${accent.badge}`}>
-                                                {role.period}
+                                                {exp.period}
                                             </span>
                                         </div>
-                                        <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
-                                            {role.description}
-                                        </p>
+
+                                        {Array.isArray(exp.companyRolePoints) && exp.companyRolePoints.length > 0 && (
+                                            <ul className="list-disc list-inside space-y-1.5 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+                                                {exp.companyRolePoints.map((point, idx) => (
+                                                    <li key={idx}>{point}</li>
+                                                ))}
+                                            </ul>
+                                        )}
+
+                                        {Array.isArray(exp.projects) && exp.projects.length > 0 && (
+                                            <div className="space-y-4 pt-4 border-t border-slate-200/60 dark:border-slate-800/80">
+                                                {exp.projects.map((proj) => (
+                                                    <details
+                                                        key={proj.name}
+                                                        className="group rounded-2xl bg-white/50 dark:bg-slate-900/50 border border-slate-200/50 dark:border-slate-800/70 overflow-hidden"
+                                                    >
+                                                        <summary className="list-none cursor-pointer p-5 flex items-center justify-between gap-4 select-none [&::-webkit-details-marker]:hidden">
+                                                            <div className="space-y-1">
+                                                                <div className="flex flex-wrap items-center gap-2">
+                                                                    <h4 className="text-base sm:text-lg font-bold">{proj.name}</h4>
+                                                                    <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                                                                        {proj.period}
+                                                                    </span>
+                                                                </div>
+                                                                <p className="text-sm text-slate-600 dark:text-slate-300">
+                                                                    <span className="font-semibold text-slate-800 dark:text-slate-100">About: </span>
+                                                                    {proj.about}
+                                                                </p>
+                                                            </div>
+                                                            <svg
+                                                                className="w-5 h-5 text-slate-500 dark:text-slate-400 shrink-0 transition-transform duration-200 group-open:rotate-180"
+                                                                fill="none"
+                                                                stroke="currentColor"
+                                                                strokeWidth="2"
+                                                                viewBox="0 0 24 24"
+                                                                aria-hidden="true"
+                                                            >
+                                                                <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+                                                            </svg>
+                                                        </summary>
+
+                                                        <div className="px-5 pb-5 pt-2 border-t border-slate-200/50 dark:border-slate-800/70 space-y-2.5">
+                                                            <p className="text-sm text-slate-600 dark:text-slate-300">
+                                                                <span className="font-semibold text-slate-800 dark:text-slate-100">Role: </span>
+                                                                {proj.role}
+                                                            </p>
+                                                            {Array.isArray(proj.highlights) && proj.highlights.length > 0 && (
+                                                                <ul className="list-disc list-inside space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                                                                    {proj.highlights.map((item, idx) => (
+                                                                        <li key={idx}>{item}</li>
+                                                                    ))}
+                                                                </ul>
+                                                            )}
+                                                        </div>
+                                                    </details>
+                                                ))}
+                                            </div>
+                                        )}
                                     </div>
                                 </div>
                             );
@@ -47,7 +119,7 @@ export default function Experience() {
                     </div>
                 </div>
 
-                <div id="education" className="pt-8 space-y-10 scroll-mt-24">
+                <div id="education" className="pt-4 space-y-8 scroll-mt-24">
                     <div className="space-y-3 reveal">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-violet-600 dark:text-violet-400">
                             Academic Background

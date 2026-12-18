@@ -24,8 +24,8 @@ export default function Hero() {
     const { profile, stats } = data;
 
     return (
-        <section id="home" className="w-full min-h-[92vh] pt-32 pb-24 lg:pt-36 lg:pb-32 px-6 sm:px-10 lg:px-16 xl:px-24 flex items-center">
-            <div className="w-full space-y-12 lg:space-y-16">
+        <section id="home" className="w-full pt-24 pb-8 lg:pt-28 lg:pb-10 px-6 sm:px-10 lg:px-16 xl:px-24 flex items-center">
+            <div className="w-full space-y-8 lg:space-y-10">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-16 items-center">
                     <div className="lg:col-span-7 space-y-8 reveal visible">
                         <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-card text-xs sm:text-sm font-semibold text-emerald-700 dark:text-emerald-300 border-emerald-500/30">
@@ -67,12 +67,12 @@ export default function Hero() {
                         </div>
                     </div>
 
-                    <div className="lg:col-span-5 reveal visible">
-                        <div className="glass-card relative overflow-hidden rounded-[2rem] p-2.5 sm:p-3">
+                    <div className="lg:col-span-5 flex justify-center lg:justify-end reveal visible">
+                        <div className="glass-card relative w-[280px] h-[280px] sm:w-[320px] sm:h-[320px] lg:w-[360px] lg:h-[360px] overflow-hidden rounded-full p-2.5">
                             <img
                                 src="/Abhi_kum.jpeg"
                                 alt={`${profile.name} portrait`}
-                                className="w-full h-[360px] sm:h-[440px] lg:h-[500px] object-cover object-[center_35%] rounded-[1.5rem]"
+                                className="w-full h-full object-cover object-[center_35%] rounded-full"
                             />
                         </div>
                     </div>
