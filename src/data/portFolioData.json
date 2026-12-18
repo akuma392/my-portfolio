@@ -5,10 +5,10 @@
     "brandSuffix": ".dev",
     "role": "Senior Full-Stack Developer",
     "bio": "Full-stack developer building responsive web applications using JavaScript, React, Node.js, Express, and REST APIs. Experienced in integrating Generative AI solutions using OpenAI, Gemini, GitHub Copilot, and Claude, with additional experience in Next.js and Python.",
-    "experienceYears": "7+ years of experience",
+    "experienceYears": "8+ years of experience",
     "availability": "Available for Opportunities & Collaborations",
     "email": "abhi.kumar5939@gmail.com",
-    "location": "Remote & India",
+    "location": "Bangalore & India",
     "socials": {
       "github": "https://github.com/akuma392",
       "linkedin": "https://www.linkedin.com/in/abhishek-kumar-12977067",
@@ -18,7 +18,7 @@
   "stats": [
     {
       "id": "exp",
-      "value": "7+",
+      "value": "8+",
       "label": "Years Experience",
       "icon": "clock",
       "color": "sky"
@@ -55,9 +55,14 @@
     {
       "id": "quick-bin",
       "title": "Quick-Bin",
+      "role": "Creator & Full-Stack Developer",
+      "location": "Remote / Personal Project",
       "category": "fullstack",
       "categoryLabel": "Full-Stack",
-      "description": "A fast notes and code snippet sharing app with syntax highlighting, instant share links, expiration timers, and real-time Supabase sync.",
+      "points": [
+        "Fast notes and code snippet sharing app with syntax highlighting.",
+        "Instant share links, expiration timers, and real-time Supabase sync."
+      ],
       "tags": [
         { "name": "React", "color": "sky" },
         { "name": "Supabase", "color": "emerald" },
@@ -72,9 +77,14 @@
     {
       "id": "ai-chat-archiver",
       "title": "AI Chat Archiver",
+      "role": "Creator & Full-Stack Developer",
+      "location": "Remote / Personal Project",
       "category": "ai",
       "categoryLabel": "AI & Tools",
-      "description": "Knowledge hub that indexes exported LLM conversations into clean Markdown with vector embeddings for instant RAG-powered semantic search.",
+      "points": [
+        "Indexes exported LLM conversations into clean Markdown files.",
+        "Uses vector embeddings for RAG-powered semantic search."
+      ],
       "tags": [
         { "name": "Python", "color": "violet" },
         { "name": "Next.js", "color": "sky" },
@@ -89,9 +99,14 @@
     {
       "id": "rich-text-editor",
       "title": "RichTextEditorV2",
+      "role": "Senior Frontend Engineer",
+      "location": "Remote / Personal Lab",
       "category": "frontend",
       "categoryLabel": "Frontend",
-      "description": "Custom CKEditor 5 enterprise build featuring inline @mentions, collaborative track changes, comment threads, and React state bindings.",
+      "points": [
+        "Custom CKEditor 5 build with inline @mentions and track changes.",
+        "Supports comment threads and predictable React state bindings."
+      ],
       "tags": [
         { "name": "CKEditor 5", "color": "emerald" },
         { "name": "React", "color": "sky" },
@@ -106,9 +121,14 @@
     {
       "id": "outfit-studio",
       "title": "Outfit Studio",
+      "role": "Creator & Frontend Developer",
+      "location": "Remote / Personal Project",
       "category": "frontend",
       "categoryLabel": "Frontend",
-      "description": "Interactive wardrobe pairing tool with automatic canvas color extraction, harmony scoring algorithms, and smooth responsive SCSS theming.",
+      "points": [
+        "Interactive wardrobe pairing tool with automatic canvas color extraction.",
+        "Includes harmony scoring algorithms and responsive SCSS theming."
+      ],
       "tags": [
         { "name": "React", "color": "sky" },
         { "name": "SCSS", "color": "pink" },
@@ -122,9 +142,14 @@
     {
       "id": "pulse-ops",
       "title": "PulseOps Analytics",
+      "role": "Full-Stack Developer",
+      "location": "Remote / Personal Project",
       "category": "fullstack",
       "categoryLabel": "Full-Stack",
-      "description": "Real-time telemetry dashboard with Node.js streams, MongoDB aggregations, role-based access control, and interactive data charts.",
+      "points": [
+        "Real-time telemetry dashboard backed by Node.js streams and MongoDB aggregations.",
+        "Features role-based access control and interactive data charts."
+      ],
       "tags": [
         { "name": "Node.js", "color": "emerald" },
         { "name": "MongoDB", "color": "green" },
@@ -138,9 +163,14 @@
     {
       "id": "documind-ai",
       "title": "DocuMind AI Assistant",
+      "role": "Creator & Full-Stack Developer",
+      "location": "Remote / Personal Project",
       "category": "ai",
       "categoryLabel": "AI & Tools",
-      "description": "Browser-based AI document summarizer and Q&A tool with streaming responses, prompt templates, and one-click Markdown export.",
+      "points": [
+        "Browser-based AI document summarizer and Q&A tool with streaming responses.",
+        "Includes prompt templates and one-click Markdown export."
+      ],
       "tags": [
         { "name": "TypeScript", "color": "indigo" },
         { "name": "OpenAI / Gemini", "color": "violet" },
@@ -163,8 +193,15 @@
         "Next.js",
         "TypeScript",
         "JavaScript",
+        "ES6",
+        "Hooks",
+        "Redux",
         "Tailwind CSS",
-        "HTML / SCSS"
+        "Bootstrap",
+        "Material UI",
+        "SASS",
+        "SCSS",
+        "HTML / CSS"
       ]
     },
     {
@@ -172,53 +209,168 @@
       "title": "Backend & Databases",
       "subtitle": "APIs, Services & Persistence",
       "accent": "emerald",
-      "skills": ["Node.js", "MongoDB", "Python", "REST APIs"]
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Firebase",
+        "Python",
+        "REST APIs",
+        "GraphQL",
+        "Middleware",
+        "JSON"
+      ]
     },
     {
       "id": "ai-tooling",
       "title": "AI & Tooling",
       "subtitle": "Editors, DevOps & LLM APIs",
       "accent": "violet",
-      "skills": ["CKEditor 5", "AI APIs", "Git & CI", "Docker"]
+      "skills": [
+        "CKEditor 5",
+        "Generative AI",
+        "AI APIs",
+        "GitHub Copilot",
+        "Claude",
+        "Playwright",
+        "Git & CI/CD",
+        "Docker",
+        "Webpack",
+        "Jest / Enzyme",
+        "JIRA"
+      ]
     }
   ],
   "experience": [
     {
-      "id": "role-1",
-      "title": "Senior Full-Stack & Frontend Developer",
-      "company": "TechNova Systems",
-      "period": "2022 — Present",
+      "id": "role-globant",
+      "company": "Globant",
+      "location": "Bangalore, India",
+      "period": "10/2022 — Present",
+      "designation": "Sr Web UI Developer",
       "accent": "sky",
-      "description": "Architected Next.js & TypeScript enterprise dashboards, built custom CKEditor 5 collaborative plugins (inline mentions & track changes), and integrated LLM-powered document summarization APIs."
+      "companyRolePoints": [
+        "Working as a Senior Front-End Developer delivering scalable React, JavaScript, and TypeScript web applications.",
+        "Partnered with UI/UX designers, backend engineers, and QA to ship high-reliability features and earned the Pat on Back Award."
+      ],
+      "projects": [
+        {
+          "name": "Omnia (Deloitte)",
+          "period": "10/2022 — Present",
+          "about": "Enterprise delivery platform built for secure authentication, accessibility, and automated release workflows.",
+          "role": "Senior Front-End Developer for Globant on the Omnia (Deloitte) engagement.",
+          "highlights": [
+            "Implemented MSAL (Microsoft Authentication Library) for secure login and session handling.",
+            "Built WCAG-compliant accessibility from scratch and contributed to CI/CD pipelines for lower environments.",
+            "Maintained Jest/Enzyme unit tests and authored Playwright end-to-end test scripts.",
+            "Used GitHub Copilot and Claude alongside Selenium WebDriver and PowerShell to generate automation and utility scripts."
+          ]
+        }
+      ]
     },
     {
-      "id": "role-2",
-      "title": "Full-Stack Developer",
-      "company": "CloudSphere Solutions",
-      "period": "2020 — 2022",
+      "id": "role-ibm",
+      "company": "IBM India",
+      "location": "Bangalore, India",
+      "period": "09/2021 — 09/2022",
+      "designation": "Front End Developer",
       "accent": "indigo",
-      "description": "Developed scalable Node.js & MongoDB REST APIs, modernized legacy React applications with Tailwind CSS, and reduced page load latency by 42% through code splitting and caching."
+      "companyRolePoints": [
+        "Working as a Front-End Developer within a multinational technology organization.",
+        "Focused on responsive React.js and JavaScript interfaces integrated with backend commerce APIs."
+      ],
+      "projects": [
+        {
+          "name": "Castrol Fastlane",
+          "period": "08/2021 — 09/2022",
+          "about": "Dealer ordering platform designed to streamline product discovery, cart management, and repeat purchases.",
+          "role": "Front-End Developer for IBM India on the Castrol Fastlane project.",
+          "highlights": [
+            "Developed a responsive Progressive Web App for dealers to search catalogs, manage carts, and submit orders.",
+            "Enabled order-history repeat workflows and detailed order tracking views.",
+            "Improved search, filtering, and paginated data rendering performance."
+          ]
+        }
+      ]
     },
     {
-      "id": "role-3",
-      "title": "Frontend Engineer",
-      "company": "PixelCraft Digital",
-      "period": "2019 — 2020",
+      "id": "role-lancesoft",
+      "company": "LanceSoft India Pvt Ltd",
+      "location": "Bangalore, India",
+      "period": "07/2021 — 09/2021",
+      "designation": "React Developer",
       "accent": "violet",
-      "description": "Crafted responsive design systems using JavaScript, React, HTML5, and modular SCSS while collaborating closely with UX designers on interactive animations and accessibility."
+      "companyRolePoints": [
+        "Working as a Front-End Developer on client engagements in the energy domain.",
+        "Built interactive Redux-backed UIs connected to RESTful backend services."
+      ],
+      "projects": [
+        {
+          "name": "Quicktunes - Shell",
+          "period": "07/2021 — 09/2021",
+          "about": "Reporting portal for the oil and gas sector enabling Shell users to generate operational and invoice reports.",
+          "role": "React Developer for LanceSoft on the Shell client account.",
+          "highlights": [
+            "Built interactive and responsive UIs using React.js, JavaScript, HTML, and CSS.",
+            "Managed application state with Redux.js and integrated RESTful APIs.",
+            "Implemented invoice PDF and report generation using React and jsPDF."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "role-capgemini",
+      "company": "Capgemini Technology Service India Limited",
+      "location": "Mumbai, India",
+      "period": "08/2016 — 04/2021",
+      "designation": "Associate Consultant",
+      "accent": "sky",
+      "companyRolePoints": [
+        "Working as a Front-End Developer across enterprise consulting and digital transformation engagements.",
+        "Delivered reusable React, Redux, and REST-integrated UI components across application boundaries."
+      ],
+      "projects": [
+        {
+          "name": "Bupa Global (Capgemini)",
+          "period": "12/2017 — 03/2021",
+          "about": "Global health and travel insurance web applications serving international customers.",
+          "role": "Front-End Developer for Capgemini on Bupa Global engagements.",
+          "highlights": [
+            "Developed interactive UIs using React.js, JavaScript, HTML, CSS, and Tailwind CSS.",
+            "Integrated Redux.js state flows with backend endpoints via API calls.",
+            "Applied RESTful API integration patterns for application-to-application data exchange."
+          ]
+        }
+      ]
     }
   ],
   "education": [
     {
-      "id": "edu-1",
-      "degree": "B.Tech in Computer Science",
-      "institution": "Institute of Technology",
-      "period": "2015 — 2019",
+      "id": "edu-bit",
+      "degree": "B.E in Electronics and Communication",
+      "institution": "Bangalore Institute of Technology, Bangalore",
+      "period": "08/2012 — 05/2016",
       "accent": "sky",
-      "description": "Focused on software engineering, data structures, database systems, and web technologies. Graduated with First Class Honors."
+      "description": "Undergraduate engineering degree completed in Bangalore."
     },
     {
-      "id": "edu-2",
+      "id": "edu-12th",
+      "degree": "Higher Secondary (10+2)",
+      "institution": "PNK College of Patna, Patna",
+      "period": "04/2010 — 05/2012",
+      "accent": "indigo",
+      "description": "Higher secondary education completed in Patna."
+    },
+    {
+      "id": "edu-10th",
+      "degree": "Secondary School (10)",
+      "institution": "DAV Public School, Patna",
+      "period": "12/2010",
+      "accent": "violet",
+      "description": "Secondary schooling completed in Patna (listed as 12/2010 — 12/2010 in CV)."
+    },
+    {
+      "id": "edu-cert",
       "degree": "Continuous Learning & Certifications",
       "institution": "Full-Stack, Cloud & Applied AI",
       "period": "2020 — Present",

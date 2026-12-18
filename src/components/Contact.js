@@ -16,8 +16,8 @@ export default function Contact({ onToast }) {
     };
 
     return (
-        <section id="contact" className="w-full py-24 lg:py-32 px-6 sm:px-10 lg:px-16 xl:px-24">
-            <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-16 items-start">
+        <section id="contact" className="w-full py-10 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-10 items-start">
                 <div className="lg:col-span-5 space-y-8 reveal">
                     <div className="space-y-4">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">

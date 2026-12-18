@@ -84,8 +84,8 @@ export default function Projects() {
     );
 
     return (
-        <section id="projects" className="w-full py-24 lg:py-32 px-6 sm:px-10 lg:px-16 xl:px-24">
-            <div className="w-full space-y-12">
+        <section id="projects" className="w-full py-10 lg:py-14 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full space-y-8">
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
                     <div className="space-y-3">
                         <span className="inline-block text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">
@@ -135,7 +135,22 @@ export default function Projects() {
                             <div className="p-7 flex-1 flex flex-col justify-between space-y-6">
                                 <div className="space-y-3">
                                     <h3 className="text-xl font-bold">{project.title}</h3>
-                                    <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{project.description}</p>
+                                    {(project.role || project.location) && (
+                                        <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                                            {project.role}
+                                            {project.role && project.location ? ' · ' : ''}
+                                            {project.location}
+                                        </p>
+                                    )}
+                                    {Array.isArray(project.points) ? (
+                                        <ul className="list-disc list-inside space-y-1.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                                            {project.points.map((point, idx) => (
+                                                <li key={idx}>{point}</li>
+                                            ))}
+                                        </ul>
+                                    ) : (
+                                        <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">{project.description}</p>
+                                    )}
                                     <div className="flex flex-wrap gap-2 pt-1">
                                         {project.tags.map((tag) => (
                                             <span key={tag.name} className={`px-2.5 py-1 rounded-lg text-xs font-medium ${TAG_COLORS[tag.color] || TAG_COLORS.slate}`}>
