@@ -1,0 +1,70 @@
+import data from '../data/portfolioData.json';
+
+const ACCENT_STYLES = {
+    sky: {
+        icon: 'bg-sky-500/15 text-sky-600 dark:text-sky-400',
+        hover: 'hover:border-sky-400/60',
+        dot: 'bg-sky-500',
+    },
+    emerald: {
+        icon: 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400',
+        hover: 'hover:border-emerald-400/60',
+        dot: 'bg-emerald-500',
+    },
+    violet: {
+        icon: 'bg-violet-500/15 text-violet-600 dark:text-violet-400',
+        hover: 'hover:border-violet-400/60',
+        dot: 'bg-violet-500',
+    },
+};
+
+export default function Skills() {
+    return (
+        <section id="skills" className="w-full py-24 lg:py-32 px-6 sm:px-10 lg:px-16 xl:px-24">
+            <div className="w-full space-y-12">
+                <div className="space-y-3 reveal">
+                    <span className="inline-block text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">
+                        Core Competencies
+                    </span>
+                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">Tech Stack &amp; Skills</h2>
+                    <p className="text-slate-600 dark:text-slate-400 max-w-2xl text-base sm:text-lg">
+                        Technologies and tools I rely on to architect scalable backends, accessible interfaces, and AI-enhanced workflows.
+                    </p>
+                </div>
+
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    {data.skillGroups.map((group) => {
+                        const style = ACCENT_STYLES[group.accent] || ACCENT_STYLES.sky;
+                        return (
+                            <div key={group.id} className="glass-card rounded-3xl p-8 space-y-6 reveal">
+                                <div className="flex items-center gap-3">
+                                    <div className={`w-11 h-11 rounded-2xl flex items-center justify-center ${style.icon}`}>
+                                        <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 className="text-xl font-bold">{group.title}</h3>
+                                        <p className="text-xs text-slate-500 dark:text-slate-400">{group.subtitle}</p>
+                                    </div>
+                                </div>
+
+                                <div className="grid grid-cols-2 gap-3.5">
+                                    {group.skills.map((skill) => (
+                                        <div
+                                            key={skill}
+                                            className={`flex items-center gap-3 p-3.5 rounded-2xl bg-white/60 dark:bg-slate-900/55 border border-slate-200/50 dark:border-slate-700/40 ${style.hover} transition-colors`}
+                                        >
+                                            <span className={`w-2.5 h-2.5 rounded-full shrink-0 ${style.dot}`} />
+                                            <span className="text-sm font-semibold">{skill}</span>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        );
+                    })}
+                </div>
+            </div>
+        </section>
+    );
+}

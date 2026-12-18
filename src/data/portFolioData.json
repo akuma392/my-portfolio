@@ -1,0 +1,229 @@
+{
+  "profile": {
+    "initials": "AK",
+    "name": "Abhishek Kumar",
+    "brandSuffix": ".dev",
+    "role": "Senior Full-Stack Developer",
+    "bio": "Full-stack developer building responsive web applications using JavaScript, React, Node.js, Express, and REST APIs. Experienced in integrating Generative AI solutions using OpenAI, Gemini, GitHub Copilot, and Claude, with additional experience in Next.js and Python.",
+    "experienceYears": "7+ years of experience",
+    "availability": "Available for Opportunities & Collaborations",
+    "email": "abhi.kumar5939@gmail.com",
+    "location": "Remote & India",
+    "socials": {
+      "github": "https://github.com/akuma392",
+      "linkedin": "https://www.linkedin.com/in/abhishek-kumar-12977067",
+      "twitter": "https://x.com"
+    }
+  },
+  "stats": [
+    {
+      "id": "exp",
+      "value": "7+",
+      "label": "Years Experience",
+      "icon": "clock",
+      "color": "sky"
+    },
+    {
+      "id": "proj",
+      "value": "40+",
+      "label": "Projects Delivered",
+      "icon": "folder",
+      "color": "indigo"
+    },
+    {
+      "id": "resp",
+      "value": "100%",
+      "label": "Responsive UI",
+      "icon": "monitor",
+      "color": "violet"
+    },
+    {
+      "id": "stack",
+      "value": "Full-Stack",
+      "label": "& AI Integration",
+      "icon": "code",
+      "color": "emerald"
+    }
+  ],
+  "projectCategories": [
+    { "id": "all", "label": "All" },
+    { "id": "fullstack", "label": "Full-Stack" },
+    { "id": "frontend", "label": "Frontend" },
+    { "id": "ai", "label": "AI & Tools" }
+  ],
+  "projects": [
+    {
+      "id": "quick-bin",
+      "title": "Quick-Bin",
+      "category": "fullstack",
+      "categoryLabel": "Full-Stack",
+      "description": "A fast notes and code snippet sharing app with syntax highlighting, instant share links, expiration timers, and real-time Supabase sync.",
+      "tags": [
+        { "name": "React", "color": "sky" },
+        { "name": "Supabase", "color": "emerald" },
+        { "name": "TypeScript", "color": "indigo" },
+        { "name": "Tailwind", "color": "slate" }
+      ],
+      "demoUrl": "#contact",
+      "githubUrl": "#contact",
+      "gradient": "from-sky-500/20 via-indigo-500/15 to-violet-500/20",
+      "previewType": "code"
+    },
+    {
+      "id": "ai-chat-archiver",
+      "title": "AI Chat Archiver",
+      "category": "ai",
+      "categoryLabel": "AI & Tools",
+      "description": "Knowledge hub that indexes exported LLM conversations into clean Markdown with vector embeddings for instant RAG-powered semantic search.",
+      "tags": [
+        { "name": "Python", "color": "violet" },
+        { "name": "Next.js", "color": "sky" },
+        { "name": "AI APIs", "color": "indigo" },
+        { "name": "Markdown", "color": "slate" }
+      ],
+      "demoUrl": "#contact",
+      "githubUrl": "#contact",
+      "gradient": "from-violet-500/20 via-fuchsia-500/15 to-indigo-500/20",
+      "previewType": "rag"
+    },
+    {
+      "id": "rich-text-editor",
+      "title": "RichTextEditorV2",
+      "category": "frontend",
+      "categoryLabel": "Frontend",
+      "description": "Custom CKEditor 5 enterprise build featuring inline @mentions, collaborative track changes, comment threads, and React state bindings.",
+      "tags": [
+        { "name": "CKEditor 5", "color": "emerald" },
+        { "name": "React", "color": "sky" },
+        { "name": "TypeScript", "color": "indigo" },
+        { "name": "SCSS", "color": "pink" }
+      ],
+      "demoUrl": "#contact",
+      "githubUrl": "#contact",
+      "gradient": "from-emerald-500/20 via-teal-500/15 to-sky-500/20",
+      "previewType": "editor"
+    },
+    {
+      "id": "outfit-studio",
+      "title": "Outfit Studio",
+      "category": "frontend",
+      "categoryLabel": "Frontend",
+      "description": "Interactive wardrobe pairing tool with automatic canvas color extraction, harmony scoring algorithms, and smooth responsive SCSS theming.",
+      "tags": [
+        { "name": "React", "color": "sky" },
+        { "name": "SCSS", "color": "pink" },
+        { "name": "Canvas API", "color": "amber" }
+      ],
+      "demoUrl": "#contact",
+      "githubUrl": "#contact",
+      "gradient": "from-rose-500/20 via-amber-500/15 to-indigo-500/20",
+      "previewType": "palette"
+    },
+    {
+      "id": "pulse-ops",
+      "title": "PulseOps Analytics",
+      "category": "fullstack",
+      "categoryLabel": "Full-Stack",
+      "description": "Real-time telemetry dashboard with Node.js streams, MongoDB aggregations, role-based access control, and interactive data charts.",
+      "tags": [
+        { "name": "Node.js", "color": "emerald" },
+        { "name": "MongoDB", "color": "green" },
+        { "name": "Next.js", "color": "sky" }
+      ],
+      "demoUrl": "#contact",
+      "githubUrl": "#contact",
+      "gradient": "from-indigo-500/20 via-sky-500/15 to-cyan-500/20",
+      "previewType": "chart"
+    },
+    {
+      "id": "documind-ai",
+      "title": "DocuMind AI Assistant",
+      "category": "ai",
+      "categoryLabel": "AI & Tools",
+      "description": "Browser-based AI document summarizer and Q&A tool with streaming responses, prompt templates, and one-click Markdown export.",
+      "tags": [
+        { "name": "TypeScript", "color": "indigo" },
+        { "name": "OpenAI / Gemini", "color": "violet" },
+        { "name": "Tailwind", "color": "sky" }
+      ],
+      "demoUrl": "#contact",
+      "githubUrl": "#contact",
+      "gradient": "from-cyan-500/20 via-sky-500/15 to-violet-500/20",
+      "previewType": "ai-summary"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "subtitle": "UI Architecture & Styling",
+      "accent": "sky",
+      "skills": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "HTML / SCSS"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend & Databases",
+      "subtitle": "APIs, Services & Persistence",
+      "accent": "emerald",
+      "skills": ["Node.js", "MongoDB", "Python", "REST APIs"]
+    },
+    {
+      "id": "ai-tooling",
+      "title": "AI & Tooling",
+      "subtitle": "Editors, DevOps & LLM APIs",
+      "accent": "violet",
+      "skills": ["CKEditor 5", "AI APIs", "Git & CI", "Docker"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "role-1",
+      "title": "Senior Full-Stack & Frontend Developer",
+      "company": "TechNova Systems",
+      "period": "2022 — Present",
+      "accent": "sky",
+      "description": "Architected Next.js & TypeScript enterprise dashboards, built custom CKEditor 5 collaborative plugins (inline mentions & track changes), and integrated LLM-powered document summarization APIs."
+    },
+    {
+      "id": "role-2",
+      "title": "Full-Stack Developer",
+      "company": "CloudSphere Solutions",
+      "period": "2020 — 2022",
+      "accent": "indigo",
+      "description": "Developed scalable Node.js & MongoDB REST APIs, modernized legacy React applications with Tailwind CSS, and reduced page load latency by 42% through code splitting and caching."
+    },
+    {
+      "id": "role-3",
+      "title": "Frontend Engineer",
+      "company": "PixelCraft Digital",
+      "period": "2019 — 2020",
+      "accent": "violet",
+      "description": "Crafted responsive design systems using JavaScript, React, HTML5, and modular SCSS while collaborating closely with UX designers on interactive animations and accessibility."
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "B.Tech in Computer Science",
+      "institution": "Institute of Technology",
+      "period": "2015 — 2019",
+      "accent": "sky",
+      "description": "Focused on software engineering, data structures, database systems, and web technologies. Graduated with First Class Honors."
+    },
+    {
+      "id": "edu-2",
+      "degree": "Continuous Learning & Certifications",
+      "institution": "Full-Stack, Cloud & Applied AI",
+      "period": "2020 — Present",
+      "accent": "indigo",
+      "description": "Completed advanced specializations in Next.js App Router, MongoDB Performance Tuning, Docker Deployment, and Generative AI API Architecture."
+    }
+  ]
+}
